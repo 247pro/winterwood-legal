@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winterwood — Privacy Policy</title>
+<link rel="stylesheet" href="_style.css">
+</head>
+<body>
+
+<nav><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
+
+<h1>Winterwood Privacy Policy</h1>
+<p class="updated">Last updated: 13 August 2026</p>
+
+<p>Winterwood identifies trees from a photograph and from a step-by-step key, and tells you how to
+grow them. This policy describes what the app actually does — it was written from the source code,
+not from a template.</p>
+
+<h2>The short version</h2>
+<ul>
+  <li>There is <strong>no account</strong>. No sign-up, no email, no password.</li>
+  <li>Your photographs are <strong>not stored on our servers</strong>. A photo is passed through to
+      an AI provider, the answer comes back, and nothing is kept.</li>
+  <li>Your saved finds — species, confidence, your notes and the photographs — stay
+      <strong>on your device only</strong>. We never receive them.</li>
+  <li>We use <strong>no advertising, analytics or tracking SDKs</strong>. We do not use the
+      Advertising Identifier (IDFA) and we do not track you across apps or websites.</li>
+  <li>We do not sell or share your data with data brokers.</li>
+  <li>The key, all species pages and the growing advice work <strong>fully offline</strong>. If you
+      never use photo identification, the app never contacts us at all.</li>
+</ul>
+
+<h2>What we process</h2>
+<table>
+  <tr><th>Data</th><th>Why</th><th>Retention</th></tr>
+  <tr>
+    <td>The photograph you take or choose</td>
+    <td>To identify the tree. Resized on your device, then sent over an encrypted connection to our
+        server and on to the AI provider that reads it.</td>
+    <td>Held in memory for the duration of the request. Never written to our storage.</td>
+  </tr>
+  <tr>
+    <td>The note you add to a shot (optional) and the shot type you picked</td>
+    <td>Sent with the photograph so the model has context.</td>
+    <td>Same as above — request only.</td>
+  </tr>
+  <tr>
+    <td>An install identifier (a random value created on your device)</td>
+    <td>To count your free identifications and to apply per-install rate limits. It is not an
+        account and is not linked to you, your name or your Apple ID.</td>
+    <td>Stored with your credit balance for up to 400 days.</td>
+  </tr>
+  <tr>
+    <td>An App Attest key identifier (Apple's device check)</td>
+    <td>To confirm the request came from a genuine, unmodified copy of Winterwood. This is what
+        stops someone extracting our key and spending our AI budget.</td>
+    <td>Up to 180 days.</td>
+  </tr>
+  <tr>
+    <td>A subscriber identifier (a random value, if you subscribe)</td>
+    <td>So your subscription can be recognised and restored. Handled by RevenueCat.</td>
+    <td>For the life of the subscription record.</td>
+  </tr>
+  <tr>
+    <td>Your IP address</td>
+    <td>Seen by our server, as with any internet request. Used only to apply hourly rate limits and
+        to keep the service available.</td>
+    <td>Short-lived rate-limit counters and standard server logs.</td>
+  </tr>
+</table>
+
+<h2>What stays on your device</h2>
+<p>Saved finds, the photographs attached to them, your notes, and everything the offline key and the
+species guide use. These are written to the app's own storage on your iPhone. We have no copy, and
+deleting the app deletes them.</p>
+
+<h2>Location</h2>
+<p>Winterwood <strong>does not request or collect your location</strong>. If a future version adds
+it, it will ask first, the answer will be attached to your own saved find on your device, and this
+policy will be updated before that version ships.</p>
+
+<h2>Who processes data on our behalf</h2>
+<table>
+  <tr><th>Provider</th><th>Role</th></tr>
+  <tr><td>Vercel</td><td>Hosts the server that passes your photograph to the AI provider.</td></tr>
+  <tr><td>fal.ai</td><td>Runs the vision model that reads the photograph.</td></tr>
+  <tr><td>Google</td><td>Supplies that vision model (Gemini), operated through fal.ai.</td></tr>
+  <tr><td>RevenueCat</td><td>Manages subscription status and restores.</td></tr>
+  <tr><td>Apple</td><td>Processes payment and provides App Attest. We never see your payment details.</td></tr>
+</table>
+<p>These providers process data to deliver the feature you asked for. They are not permitted to use
+your photographs to train models on our behalf.</p>
+
+<h2>Children</h2>
+<p>Winterwood is not directed at children under 13 and does not knowingly collect data from them.
+There is no account, no profile and no social feature.</p>
+
+<h2>Your rights</h2>
+<p>Because there is no account, we hold almost nothing that can be traced to you. If you want the
+credit record tied to your install deleted, email us with the install identifier shown in
+<em>Settings</em> inside the app and we will remove it. Deleting the app removes everything held on
+your device.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes materially, the date at the top changes and the new version is published
+here before the app version it describes is released.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:1anfibi@gmail.com">1anfibi@gmail.com</a></p>
+
+<footer>Winterwood — Tree ID &amp; Care</footer>
+
+</body>
+</html>
